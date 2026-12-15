@@ -12,7 +12,30 @@ public  class SeedData
     public static List<Member> members = new List<Member>
     {
         new Member {Id = 1, Name = "John Doe", Email = "john.doe@example.com", PhoneNumber = "123-456-7890", DateOfBirth = new DateTime(1990, 1, 1) }
+    };
 
+    public static List<User> users = new List<User>
+    {
+        
+    };
+    public static List<Loan> loans =new List<Loan>
+    {
+        
+    };
+
+    public static List<Category> categories =new List<Category>
+    {
+        
+    };
+
+    public static List<Notification> notifications =new List<Notification>
+    {
+        
+    };
+
+    public static List<Author> authors = new List<Author>
+    {
+        
     };
 
 }

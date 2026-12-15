@@ -1,0 +1,520 @@
+{
+  "metadata": {
+    "name": "LMS Learning Seed Dataset",
+    "version": "1.0",
+    "asOfUtc": "2026-12-15T00:00:00Z",
+    "notes": [
+      "Fictional learning data.",
+      "passwordHash is null intentionally; generate hashes at application startup.",
+      "In-memory changes reset when the API process restarts.",
+      "Each Book represents one lendable item in this simplified project."
+    ],
+    "demoPasswordForAllSeedUsers": "Library@12345",
+    "demoPasswordWarning": "Local learning only. Hash this password at startup. Never store plain-text passwords or publish demo credentials."
+  },
+  "authors": [
+    {
+      "id": "6bb789af-e43f-50ec-8e47-19aa33b45bf8",
+      "fullName": "Chimamanda Ngozi Adichie",
+      "biography": "Nigerian novelist and essayist.",
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "2dc82ceb-e5f9-5b44-ab67-447a2ca52eb9",
+      "fullName": "George Orwell",
+      "biography": "English novelist and essayist.",
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "f2b1ed0c-bb2a-52aa-854a-9b5649e931d2",
+      "fullName": "Jane Austen",
+      "biography": "English novelist.",
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "aa1822db-1ff4-50d0-ab92-44091f8eaff3",
+      "fullName": "Chinua Achebe",
+      "biography": "Nigerian novelist and poet.",
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "4975851c-abe8-58c0-a339-2aec9e1a1bf7",
+      "fullName": "Paulo Coelho",
+      "biography": "Brazilian novelist.",
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "bef93194-1cb1-59cb-9a0c-bd6f0006440e",
+      "fullName": "Toni Morrison",
+      "biography": "American novelist and editor.",
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "7bc4452e-9e81-5d3c-9c8e-640a9e9b53bb",
+      "fullName": "Yuval Noah Harari",
+      "biography": "Historian and nonfiction author.",
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "dc3dea9f-df87-55b9-8d8b-36d47eecf521",
+      "fullName": "James Clear",
+      "biography": "Writer focused on habits and personal development.",
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "5c9eeb02-53b3-5fb2-9982-45c9d423e93f",
+      "name": "Fiction",
+      "description": "Novels and literary fiction.",
+      "isActive": true
+    },
+    {
+      "id": "767a2ca6-4dff-5fd4-8d4c-4a603ea533c6",
+      "name": "Classic Literature",
+      "description": "Classic works of literature.",
+      "isActive": true
+    },
+    {
+      "id": "4b0c9682-0947-5d7f-9f92-dd8bf6274006",
+      "name": "African Literature",
+      "description": "Literature by African writers.",
+      "isActive": true
+    },
+    {
+      "id": "30e92b26-e375-5bc8-a426-ed6647b4e82b",
+      "name": "Personal Development",
+      "description": "Habits, productivity, and growth.",
+      "isActive": true
+    },
+    {
+      "id": "45112e7a-0b92-548e-9b17-65de1a4bb26f",
+      "name": "History & Society",
+      "description": "History, culture, and society.",
+      "isActive": true
+    },
+    {
+      "id": "52452472-3956-52ca-afe9-99557bc8bfeb",
+      "name": "Science & Technology",
+      "description": "Science and technology.",
+      "isActive": true
+    }
+  ],
+  "users": [
+    {
+      "id": "faf04a8e-a9b1-5f6b-a9e0-dfc52426db21",
+      "fullName": "LMS Administrator",
+      "email": "admin@lms.local",
+      "passwordHash": null,
+      "role": "Admin",
+      "isActive": true,
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "a9cb4f01-77f1-5582-abb1-7eebe29aa928",
+      "fullName": "Sara Bekele",
+      "email": "sara.librarian@lms.local",
+      "passwordHash": null,
+      "role": "Librarian",
+      "isActive": true,
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "ae7ff600-79b1-5cf0-a6b9-d139c409bdf0",
+      "fullName": "Daniel Tesfaye",
+      "email": "daniel.librarian@lms.local",
+      "passwordHash": null,
+      "role": "Librarian",
+      "isActive": true,
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "1bb573b6-f639-5b7f-ae4d-9a9257448883",
+      "fullName": "Mekdes Alemu",
+      "email": "mekdes.member@lms.local",
+      "passwordHash": null,
+      "role": "Member",
+      "isActive": true,
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "69d0e1a0-29cc-5087-b849-443406383009",
+      "fullName": "Abel Girma",
+      "email": "abel.member@lms.local",
+      "passwordHash": null,
+      "role": "Member",
+      "isActive": true,
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "78f21202-9593-5958-bdc0-5757a1d1f4e0",
+      "fullName": "Hana Worku",
+      "email": "hana.member@lms.local",
+      "passwordHash": null,
+      "role": "Member",
+      "isActive": true,
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "ae08d4e6-f740-5b78-990b-09af2dba0ca1",
+      "fullName": "Yonas Kebede",
+      "email": "yonas.member@lms.local",
+      "passwordHash": null,
+      "role": "Member",
+      "isActive": true,
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    },
+    {
+      "id": "192bcf5c-46df-596c-aa29-0e3192e34e96",
+      "fullName": "Rahel Tadesse",
+      "email": "rahel.member@lms.local",
+      "passwordHash": null,
+      "role": "Member",
+      "isActive": true,
+      "createdAtUtc": "2026-12-01T08:00:00Z"
+    }
+  ],
+  "books": [
+    {
+      "id": "c2a2977e-a5f9-5a7e-8388-36e323268bc2",
+      "title": "Half of a Yellow Sun",
+      "isbn": "9780007200283",
+      "description": "A novel set during the Nigerian Civil War.",
+      "authorId": "6bb789af-e43f-50ec-8e47-19aa33b45bf8",
+      "categoryId": "4b0c9682-0947-5d7f-9f92-dd8bf6274006",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "c236456b-427f-5d28-8ab6-ee8fb8f55f91",
+      "title": "Americanah",
+      "isbn": "9780007356348",
+      "description": "A story of identity, migration, and belonging.",
+      "authorId": "6bb789af-e43f-50ec-8e47-19aa33b45bf8",
+      "categoryId": "5c9eeb02-53b3-5fb2-9982-45c9d423e93f",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "1fb77000-35c4-588e-83f8-9757006eebf2",
+      "title": "1984",
+      "isbn": "9780451524935",
+      "description": "A dystopian novel about surveillance and power.",
+      "authorId": "2dc82ceb-e5f9-5b44-ab67-447a2ca52eb9",
+      "categoryId": "767a2ca6-4dff-5fd4-8d4c-4a603ea533c6",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "189ee4b1-0953-5460-8d66-54e5865d9f32",
+      "title": "Animal Farm",
+      "isbn": "9780451526342",
+      "description": "A political allegory told through a farm.",
+      "authorId": "2dc82ceb-e5f9-5b44-ab67-447a2ca52eb9",
+      "categoryId": "767a2ca6-4dff-5fd4-8d4c-4a603ea533c6",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "1a68ccb5-c75e-5ff5-a524-e55058410de9",
+      "title": "Pride and Prejudice",
+      "isbn": "9780141439518",
+      "description": "A classic novel of manners and relationships.",
+      "authorId": "f2b1ed0c-bb2a-52aa-854a-9b5649e931d2",
+      "categoryId": "767a2ca6-4dff-5fd4-8d4c-4a603ea533c6",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "ea850378-2a6e-5f2c-806b-1b3e8f15a88b",
+      "title": "Things Fall Apart",
+      "isbn": "9780385474542",
+      "description": "A novel about Igbo society and colonial change.",
+      "authorId": "aa1822db-1ff4-50d0-ab92-44091f8eaff3",
+      "categoryId": "4b0c9682-0947-5d7f-9f92-dd8bf6274006",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "d686b160-1369-5210-b44e-5c8765b31823",
+      "title": "The Alchemist",
+      "isbn": "9780061122415",
+      "description": "A philosophical novel about a journey and purpose.",
+      "authorId": "4975851c-abe8-58c0-a339-2aec9e1a1bf7",
+      "categoryId": "5c9eeb02-53b3-5fb2-9982-45c9d423e93f",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "48316474-07a4-59b3-8221-868c7d05a4c0",
+      "title": "Beloved",
+      "isbn": "9781400033416",
+      "description": "A novel exploring memory, family, and freedom.",
+      "authorId": "bef93194-1cb1-59cb-9a0c-bd6f0006440e",
+      "categoryId": "5c9eeb02-53b3-5fb2-9982-45c9d423e93f",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "bc1c1d5e-a45c-5d99-bd5d-fcdbf951c2d4",
+      "title": "Sapiens",
+      "isbn": "9780062316097",
+      "description": "A broad history of humankind.",
+      "authorId": "7bc4452e-9e81-5d3c-9c8e-640a9e9b53bb",
+      "categoryId": "45112e7a-0b92-548e-9b17-65de1a4bb26f",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "1f13cae8-a1a7-5762-b614-e2e4c8311458",
+      "title": "Homo Deus",
+      "isbn": "9780062464316",
+      "description": "A look at possible futures for humanity.",
+      "authorId": "7bc4452e-9e81-5d3c-9c8e-640a9e9b53bb",
+      "categoryId": "45112e7a-0b92-548e-9b17-65de1a4bb26f",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "2c34a366-ad40-5cac-a4da-a5ed63794952",
+      "title": "Atomic Habits",
+      "isbn": "9780735211292",
+      "description": "A practical guide to building better habits.",
+      "authorId": "dc3dea9f-df87-55b9-8d8b-36d47eecf521",
+      "categoryId": "30e92b26-e375-5bc8-a426-ed6647b4e82b",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "1e5ac617-292e-54b6-8334-a2bb2f04eec6",
+      "title": "The Power of Habit",
+      "isbn": "9780812981605",
+      "description": "An exploration of how habits work.",
+      "authorId": "dc3dea9f-df87-55b9-8d8b-36d47eecf521",
+      "categoryId": "30e92b26-e375-5bc8-a426-ed6647b4e82b",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "ce985890-b509-5cd0-aef7-e6a79eedfa26",
+      "title": "Purple Hibiscus",
+      "isbn": "9781616202415",
+      "description": "A coming-of-age story set in Nigeria.",
+      "authorId": "6bb789af-e43f-50ec-8e47-19aa33b45bf8",
+      "categoryId": "4b0c9682-0947-5d7f-9f92-dd8bf6274006",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "37e2ffbf-ae8a-5eb3-a974-24612ffd81eb",
+      "title": "No Longer at Ease",
+      "isbn": "9780385474543",
+      "description": "A novel about a young Nigerian civil servant.",
+      "authorId": "aa1822db-1ff4-50d0-ab92-44091f8eaff3",
+      "categoryId": "4b0c9682-0947-5d7f-9f92-dd8bf6274006",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "65728429-1e92-5efb-b301-2a6233f8d729",
+      "title": "Emma",
+      "isbn": "9780141439587",
+      "description": "A classic novel about matchmaking and self-discovery.",
+      "authorId": "f2b1ed0c-bb2a-52aa-854a-9b5649e931d2",
+      "categoryId": "767a2ca6-4dff-5fd4-8d4c-4a603ea533c6",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "84d3451c-afdb-5300-b55d-dd840705d0a1",
+      "title": "The Road to Wigan Pier",
+      "isbn": "9780156033112",
+      "description": "An essayistic work on social conditions.",
+      "authorId": "2dc82ceb-e5f9-5b44-ab67-447a2ca52eb9",
+      "categoryId": "45112e7a-0b92-548e-9b17-65de1a4bb26f",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "4d6b50a6-6f21-5afc-8f1d-100f2c445e9e",
+      "title": "The Bluest Eye",
+      "isbn": "9780307278449",
+      "description": "A novel about race, beauty, and identity.",
+      "authorId": "bef93194-1cb1-59cb-9a0c-bd6f0006440e",
+      "categoryId": "5c9eeb02-53b3-5fb2-9982-45c9d423e93f",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "d2dfc87b-3334-5fe8-91a1-825657269943",
+      "title": "Brida",
+      "isbn": "9780061579232",
+      "description": "A novel about spiritual searching.",
+      "authorId": "4975851c-abe8-58c0-a339-2aec9e1a1bf7",
+      "categoryId": "5c9eeb02-53b3-5fb2-9982-45c9d423e93f",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "861aef15-858e-5c1a-a098-cafc17d21c71",
+      "title": "The Code Book",
+      "isbn": "9780385495325",
+      "description": "An introduction to the history of codes and cryptography.",
+      "authorId": "7bc4452e-9e81-5d3c-9c8e-640a9e9b53bb",
+      "categoryId": "52452472-3956-52ca-afe9-99557bc8bfeb",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    },
+    {
+      "id": "aad8a8f6-2c26-5e5f-ae4a-a73f64e2a881",
+      "title": "The Habit Journal",
+      "isbn": "9780000000020",
+      "description": "A fictional workbook for habit tracking.",
+      "authorId": "dc3dea9f-df87-55b9-8d8b-36d47eecf521",
+      "categoryId": "30e92b26-e375-5bc8-a426-ed6647b4e82b",
+      "coverImagePath": null,
+      "isActive": true,
+      "createdAtUtc": "2026-12-02T09:00:00Z"
+    }
+  ],
+  "loans": [
+    {
+      "id": "47c152bc-e8c3-5ee6-ad9d-8138c0a72040",
+      "bookId": "c2a2977e-a5f9-5a7e-8388-36e323268bc2",
+      "memberId": "1bb573b6-f639-5b7f-ae4d-9a9257448883",
+      "issuedAtUtc": "2026-12-10T09:00:00Z",
+      "dueAtUtc": "2026-12-24T09:00:00Z",
+      "returnedAtUtc": null,
+      "status": "Active"
+    },
+    {
+      "id": "31351baa-91d3-5af5-9ffa-771d27ecac89",
+      "bookId": "1fb77000-35c4-588e-83f8-9757006eebf2",
+      "memberId": "69d0e1a0-29cc-5087-b849-443406383009",
+      "issuedAtUtc": "2026-11-20T09:00:00Z",
+      "dueAtUtc": "2026-12-04T09:00:00Z",
+      "returnedAtUtc": null,
+      "status": "Overdue"
+    },
+    {
+      "id": "ad8592fa-1910-5bcc-a659-1f603a9e052d",
+      "bookId": "ea850378-2a6e-5f2c-806b-1b3e8f15a88b",
+      "memberId": "78f21202-9593-5958-bdc0-5757a1d1f4e0",
+      "issuedAtUtc": "2026-12-05T10:00:00Z",
+      "dueAtUtc": "2026-12-19T10:00:00Z",
+      "returnedAtUtc": null,
+      "status": "Active"
+    },
+    {
+      "id": "113e06ac-41c5-504d-bd2d-2a80ca04133f",
+      "bookId": "2c34a366-ad40-5cac-a4da-a5ed63794952",
+      "memberId": "ae08d4e6-f740-5b78-990b-09af2dba0ca1",
+      "issuedAtUtc": "2026-11-01T08:30:00Z",
+      "dueAtUtc": "2026-11-15T08:30:00Z",
+      "returnedAtUtc": "2026-11-13T14:15:00Z",
+      "status": "Returned"
+    },
+    {
+      "id": "8d60d611-fff8-52e3-8415-442babb19c72",
+      "bookId": "bc1c1d5e-a45c-5d99-bd5d-fcdbf951c2d4",
+      "memberId": "192bcf5c-46df-596c-aa29-0e3192e34e96",
+      "issuedAtUtc": "2026-11-25T11:00:00Z",
+      "dueAtUtc": "2026-12-09T11:00:00Z",
+      "returnedAtUtc": "2026-12-08T15:00:00Z",
+      "status": "Returned"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "16d2a8a1-9d8e-517c-a3df-02322a1d7fc1",
+      "userId": "1bb573b6-f639-5b7f-ae4d-9a9257448883",
+      "title": "Book issued",
+      "message": "Half of a Yellow Sun has been issued to you.",
+      "type": "LoanIssued",
+      "isRead": false,
+      "createdAtUtc": "2026-12-10T09:01:00Z"
+    },
+    {
+      "id": "c3e9eb72-21f9-57ea-a569-8d7f11987fa7",
+      "userId": "69d0e1a0-29cc-5087-b849-443406383009",
+      "title": "Book overdue",
+      "message": "Your loan for 1984 is overdue. Please return it.",
+      "type": "LoanOverdue",
+      "isRead": false,
+      "createdAtUtc": "2026-12-05T08:00:00Z"
+    },
+    {
+      "id": "28f362e1-75a9-54c2-ad0d-2106a23a03de",
+      "userId": "78f21202-9593-5958-bdc0-5757a1d1f4e0",
+      "title": "Book issued",
+      "message": "Things Fall Apart has been issued to you.",
+      "type": "LoanIssued",
+      "isRead": true,
+      "createdAtUtc": "2026-12-05T10:01:00Z"
+    },
+    {
+      "id": "ef77855f-08b6-5ade-b135-71563819e0b5",
+      "userId": "ae08d4e6-f740-5b78-990b-09af2dba0ca1",
+      "title": "Book returned",
+      "message": "Your return of Atomic Habits was recorded.",
+      "type": "LoanReturned",
+      "isRead": true,
+      "createdAtUtc": "2026-11-13T14:16:00Z"
+    },
+    {
+      "id": "0e869fa4-73e3-5c34-9415-55e49d6856d4",
+      "userId": "192bcf5c-46df-596c-aa29-0e3192e34e96",
+      "title": "Book returned",
+      "message": "Your return of Sapiens was recorded.",
+      "type": "LoanReturned",
+      "isRead": true,
+      "createdAtUtc": "2026-12-08T15:01:00Z"
+    },
+    {
+      "id": "6241da38-c490-5698-840b-e9d62e38bc78",
+      "userId": "a9cb4f01-77f1-5582-abb1-7eebe29aa928",
+      "title": "Overdue loan detected",
+      "message": "1984 borrowed by Abel Girma is overdue.",
+      "type": "LoanOverdue",
+      "isRead": false,
+      "createdAtUtc": "2026-12-05T08:00:00Z"
+    },
+    {
+      "id": "6289a051-4e37-5375-a3f3-4b443b40097e",
+      "userId": "faf04a8e-a9b1-5f6b-a9e0-dfc52426db21",
+      "title": "Welcome",
+      "message": "The LMS demo environment is ready.",
+      "type": "General",
+      "isRead": false,
+      "createdAtUtc": "2026-12-01T08:05:00Z"
+    },
+    {
+      "id": "e4f46783-a58e-5256-bf03-fe25a24282f9",
+      "userId": "1bb573b6-f639-5b7f-ae4d-9a9257448883",
+      "title": "New catalogue books",
+      "message": "New books have been added to the catalogue.",
+      "type": "General",
+      "isRead": true,
+      "createdAtUtc": "2026-12-03T12:00:00Z"
+    }
+  ]
+}
