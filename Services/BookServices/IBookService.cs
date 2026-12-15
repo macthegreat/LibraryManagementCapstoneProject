@@ -9,6 +9,6 @@ public interface IBookService
     List<Book> GetAllBooks(BookQuery query);
     Book?  GetBookById(int id);
     Book? CreateBook(CreateBookDto bookDto);
-    Book? UpdateBook(int id, CreateBookDto bookDto);
+    Book? UpdateBook(int id, UpdateBookRequest updateBookRequest);
     void DeleteBook(int id);
 }

@@ -38,7 +38,7 @@ public class BookService : IBookService
         books.Add(newBook);
         return newBook;
     }
-    public Book? UpdateBook(int id, CreateBookDto bookDto)
+    public Book? UpdateBook(int id, UpdateBookRequest bookDto)
     {
         var existingBook = books.FirstOrDefault(b => b.Id == id);
         if (existingBook == null)

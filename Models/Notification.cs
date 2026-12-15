@@ -1,4 +1,5 @@
 namespace Library.Api.Models;
+using Library.Api.Enums;
 
 public class Notification
 {

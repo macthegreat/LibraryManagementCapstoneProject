@@ -33,3 +33,4 @@
 /Users/administrator/Documents/c#_projects/Library.Api/obj/Debug/net10.0/Library.Api.csproj.AssemblyReference.cache
 /Users/administrator/Documents/c#_projects/Library.Api/obj/Debug/net10.0/Library.Api.MvcApplicationPartsAssemblyInfo.cs
 /Users/administrator/Documents/c#_projects/Library.Api/obj/Debug/net10.0/Library..F301F6DA.Up2Date
+/Users/administrator/Documents/c#_projects/Library.Api/obj/Debug/net10.0/Library.Api.sourcelink.json
